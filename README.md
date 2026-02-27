@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**sreejith0217/sreejith0217** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Sreejith Jayan
 
-Here are some ideas to get you started:
+Senior Product Operations Manager at LinkedIn | UC Berkeley MBA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm expanding into Python and AI development to build practical, data-driven tools. My focus is on functional automation and clear reasoning - not generative wrappers.
+
+## What I'm Building
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| Wardrobe Manager | AI-assisted outfit planning with data structuring | Python, Claude API |
+| *(more coming)* | | |
+
+## Current Focus
+- Python for backend logic and AI integration
+- Applied AI with measurable utility
+- Long-term: AI-powered robotics research
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/sreejithjayan/)
